@@ -1,0 +1,35 @@
+:root {
+    --primary-color: #007afe;
+    --primary-hover-color: #0168d9;
+}
+
+.btn-primary {
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+}
+
+.btn-primary:hover {
+    cursor: pointer;
+    background-color: var(--primary-hover-color);
+}
+
+.hidden {
+    display: none;
+}
+
+.table {
+    text-align: center;
+    display: table;
+}
+
+.row {
+    display: table-row;
+}
+
+.cell {
+    display: table-cell;
+    padding: 15px;
+}

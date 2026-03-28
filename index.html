@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./public/css/base.css">
+  <link rel="stylesheet" href="./public/css/estilos.css">
+  <link rel="stylesheet" href="./public/css/helper.css">
+  <link rel="stylesheet" href="./public/css/toastify.css">
+  <script type="module" src="./public/js/index.js"></script>
+  <title>Formulario de consulta</title>
+</head>
+<body>
+  <main>
+    <div id="loader" class="loader hidden"></div>
+    <form class="table" id="miformulario">
+
+      <div class="row">
+        <label class="cell" for="dni">DNI:</label>
+        <input
+          value="12345678I"
+          class="cell"
+          type="text"
+          id="dni"
+          name="dni"
+          placeholder="12345678Z"
+          maxlength="9"
+          required
+        >
+      </div>
+
+      <div class="row">
+        <label class="cell" for="iban">IBAN:</label>
+        <input
+          value="ES11 0000 0000 0000 0000 0000"
+          class="cell"
+          type="text"
+          id="iban"
+          name="iban"
+          placeholder="ES91 2100 0418 4502 0005 1332"
+          maxlength="29"
+          required
+        >
+      </div>
+      <button style="margin: auto;" class="btn-primary" type="submit" id="boton">Enviar</button>
+    </form>
+  </main>
+</body>
+</html>
